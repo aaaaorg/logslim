@@ -1,0 +1,20 @@
+{
+  "name": "@aaaaorg/logslim",
+  "version": "0.1.0",
+  "description": "Extract signal from LLM session transcripts — decisions, errors, commands, files changed",
+  "main": "index.js",
+  "bin": {
+    "logslim": "./cli.js"
+  },
+  "keywords": ["llm", "session", "transcript", "extract", "slim", "cli", "openclaw", "claude"],
+  "author": "kostadin <kostadin@aaaaorg>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aaaaorg/logslim.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": ["cli.js", "index.js", "README.md", "LICENSE"]
+}
